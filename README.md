@@ -12,7 +12,7 @@ Evaluated using precision, recall, and F1-score (not accuracy alone)
 
 FINDINGS
 
-OVertime is the strongest predictor of attrition
+Overtime is the strongest predictor of attrition
 Lower tenure and lower income increase turnover risk
 Random Forest provided the best balance of recall and precision
 
